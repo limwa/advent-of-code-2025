@@ -1,0 +1,11 @@
+# TODO: after copying this template, change the project name
+# and add the package as a member of the workspace.
+
+[package]
+name = "template"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+aoc2025 = { path = "../aoc2025" }
